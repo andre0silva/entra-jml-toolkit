@@ -4,8 +4,6 @@ Desligue um colaborador no Entra ID em segundos: bloqueia o login, derruba todas
 
 > Conta desabilitada não é conta desligada. Sem revogar as sessões, o token de quem saiu continua válido no Teams, no Outlook e no SharePoint por até horas.
 
-![demo](docs/demo.gif)
-
 ## O que o script faz
 
 | Etapa | Ação | Observação |
