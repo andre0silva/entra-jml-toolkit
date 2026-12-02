@@ -1,0 +1,6 @@
+"Timestamp","UPN","Action","Target","Status","Detail"
+"2026-12-07T09:14:02","joao.silva@contoso.com","Bloquear login","","OK",""
+"2026-12-07T09:14:03","joao.silva@contoso.com","Revogar sessões","","OK",""
+"2026-12-07T09:14:04","joao.silva@contoso.com","Remover de grupo","GRP-Financeiro-Leitura","OK",""
+"2026-12-07T09:14:04","joao.silva@contoso.com","Remover de grupo","M365-Projeto-Orion","OK",""
+"2026-12-07T09:14:05","joao.silva@contoso.com","Remover de grupo","DYN-Todos-SP","AVISO","Grupo dinâmico: sai sozinho quando os atributos mudarem"
